@@ -1,0 +1,28 @@
+name: Proves del laboratori
+
+on:
+  push:
+    branches: [main]
+    paths: ["exemples/**", "proves/**", ".github/workflows/exemples.yml"]
+  pull_request:
+    paths: ["exemples/**", "proves/**", ".github/workflows/exemples.yml"]
+  schedule:
+    # El dia 1 de cada mes: si un paquet nou d'Ubuntu trenca res, es veu aquí.
+    - cron: "23 5 1 * *"
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  laboratori:
+    name: Permisos i laboratoris contra el núvol simulat
+    runs-on: ubuntu-26.04
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: python3 -m venv .venv && .venv/bin/pip install -q --require-hashes -r exemples/requirements.txt
+      - run: .venv/bin/python proves/prova.py

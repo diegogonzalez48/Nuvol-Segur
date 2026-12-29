@@ -1,0 +1,79 @@
+site_name: Núvol segur
+site_description: "Permisos, dipòsits, xarxes, secrets i costos al núvol, practicat en un AWS simulat al teu ordinador, sense compte ni targeta"
+site_author: Diego González
+site_url: https://diegogonzalez48.github.io/Nuvol-Segur/
+repo_url: https://github.com/diegogonzalez48/Nuvol-Segur
+repo_name: Nuvol-Segur
+edit_uri: edit/main/docs/
+docs_dir: docs
+theme:
+  name: material
+  language: ca
+  # Fonts del sistema: el navegador no contacta amb Google Fonts.
+  font: false
+  features:
+    - navigation.instant
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - toc.follow
+    - search.highlight
+    - content.code.copy
+    - content.code.annotate
+    - content.tabs.link
+  palette:
+    - scheme: default
+      primary: teal
+      accent: teal
+      toggle:
+        icon: material/weather-night
+        name: Mode fosc
+    - scheme: slate
+      primary: teal
+      accent: teal
+      toggle:
+        icon: material/weather-sunny
+        name: Mode clar
+nav:
+  - "Inici": index.md
+  - "1 · Entendre-ho":
+      - "L0 · L'ordinador d'un altre": l0-que-es.md
+      - "L1 · El laboratori": l1-laboratori.md
+  - "2 · Les quatre portes":
+      - "L2 · Qui pot fer què": l2-permisos.md
+      - "L3 · Els dipòsits": l3-diposits.md
+      - "L4 · La xarxa i les màquines": l4-xarxa.md
+      - "L5 · Claus i secrets": l5-claus.md
+  - "3 · Governar-ho":
+      - "L6 · Diners i rastre": l6-diners.md
+      - "L7 · Els altres núvols, i sortir-ne": l7-altres.md
+  - "4 · Laboratoris":
+      - "Lab 1 · Vuit errors": labs/lab1.md
+      - "Lab 2 · La clau publicada": labs/lab2.md
+  - "Annexos":
+      - "A · Full de referència": annexos/xuleta.md
+      - "B · Ús als mòduls": annexos/moduls.md
+  - "Bibliografia oficial": bibliografia.md
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - footnotes
+  - def_list
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.keys
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  # Inclou els fitxers de exemples/ dins les pàgines: el que es llegeix és el que s'ha executat.
+  - pymdownx.snippets:
+      base_path: ["."]
+      check_paths: true

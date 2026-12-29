@@ -1,0 +1,7 @@
+site/
+.venv/
+__pycache__/
+.cache/
+# Es generen: mai al repositori
+*.key
+.env
