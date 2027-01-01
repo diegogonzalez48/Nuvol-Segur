@@ -5,6 +5,8 @@
 
 ## Què llogues
 
+[![A IaaS, PaaS i SaaS, les dades i els usuaris són sempre cosa teva](assets/images/qui-porta-que.svg){ width="800" loading=lazy }](assets/images/qui-porta-que.svg)
+
 | | Exemple | Tu portes | Ells porten |
 | --- | --- | --- | --- |
 | **IaaS** | Una màquina virtual | Sistema, pegats, tallafocs, dades | Edifici, maquinari, hipervisor |

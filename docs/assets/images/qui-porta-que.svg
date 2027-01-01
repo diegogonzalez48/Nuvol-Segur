@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" role="img" aria-labelledby="t d" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+<title id="t">Qui porta què</title>
+<desc id="d">Taula de responsabilitats. A la sala pròpia ho portes tot. Amb IaaS portes del sistema operatiu cap amunt; amb PaaS, la configuració i les dades; amb SaaS, només usuaris i dades, que són sempre teus.</desc>
+<defs></defs>
+<rect x="1" y="1" width="798" height="438" rx="14" fill="#ffffff" stroke="#c3d0d4"/>
+<text x="28" y="40" font-size="21" font-weight="700" fill="#00695c">Qui porta què</text>
+<text x="274" y="72" font-size="16" fill="#17313a" text-anchor="middle" font-weight="700">A l&#x27;aula</text>
+<text x="274" y="90" font-size="13" fill="#48606a" text-anchor="middle" font-weight="400">el teu servidor</text>
+<text x="418" y="72" font-size="16" fill="#17313a" text-anchor="middle" font-weight="700">IaaS</text>
+<text x="418" y="90" font-size="13" fill="#48606a" text-anchor="middle" font-weight="400">una màquina</text>
+<text x="562" y="72" font-size="16" fill="#17313a" text-anchor="middle" font-weight="700">PaaS</text>
+<text x="562" y="90" font-size="13" fill="#48606a" text-anchor="middle" font-weight="400">una base de dades</text>
+<text x="706" y="72" font-size="16" fill="#17313a" text-anchor="middle" font-weight="700">SaaS</text>
+<text x="706" y="90" font-size="13" fill="#48606a" text-anchor="middle" font-weight="400">correu, ofimàtica</text>
+<text x="28" y="124" font-size="14" fill="#17313a" text-anchor="start" font-weight="600">Dades</text>
+<rect x="206" y="100" width="136" height="36" rx="6" fill="#fdeedd" stroke="#a34700" stroke-width="1.6"/>
+<text x="274" y="123" font-size="14" fill="#a34700" text-anchor="middle" font-weight="700">tu</text>
+<rect x="350" y="100" width="136" height="36" rx="6" fill="#fdeedd" stroke="#a34700" stroke-width="1.6"/>
+<text x="418" y="123" font-size="14" fill="#a34700" text-anchor="middle" font-weight="700">tu</text>
+<rect x="494" y="100" width="136" height="36" rx="6" fill="#fdeedd" stroke="#a34700" stroke-width="1.6"/>
+<text x="562" y="123" font-size="14" fill="#a34700" text-anchor="middle" font-weight="700">tu</text>
+<rect x="638" y="100" width="136" height="36" rx="6" fill="#fdeedd" stroke="#a34700" stroke-width="1.6"/>
+<text x="706" y="123" font-size="14" fill="#a34700" text-anchor="middle" font-weight="700">tu</text>
+<text x="28" y="166" font-size="14" fill="#17313a" text-anchor="start" font-weight="600">Usuaris i permisos</text>
+<rect x="206" y="142" width="136" height="36" rx="6" fill="#fdeedd" stroke="#a34700" stroke-width="1.6"/>
+<text x="274" y="165" font-size="14" fill="#a34700" text-anchor="middle" font-weight="700">tu</text>
+<rect x="350" y="142" width="136" height="36" rx="6" fill="#fdeedd" stroke="#a34700" stroke-width="1.6"/>
+<text x="418" y="165" font-size="14" fill="#a34700" text-anchor="middle" font-weight="700">tu</text>
+<rect x="494" y="142" width="136" height="36" rx="6" fill="#fdeedd" stroke="#a34700" stroke-width="1.6"/>
+<text x="562" y="165" font-size="14" fill="#a34700" text-anchor="middle" font-weight="700">tu</text>
+<rect x="638" y="142" width="136" height="36" rx="6" fill="#fdeedd" stroke="#a34700" stroke-width="1.6"/>
+<text x="706" y="165" font-size="14" fill="#a34700" text-anchor="middle" font-weight="700">tu</text>
+<text x="28" y="208" font-size="14" fill="#17313a" text-anchor="start" font-weight="600">Aplicació</text>
+<rect x="206" y="184" width="136" height="36" rx="6" fill="#fdeedd" stroke="#a34700" stroke-width="1.6"/>
+<text x="274" y="207" font-size="14" fill="#a34700" text-anchor="middle" font-weight="700">tu</text>
+<rect x="350" y="184" width="136" height="36" rx="6" fill="#fdeedd" stroke="#a34700" stroke-width="1.6"/>
+<text x="418" y="207" font-size="14" fill="#a34700" text-anchor="middle" font-weight="700">tu</text>
+<rect x="494" y="184" width="136" height="36" rx="6" fill="#fdeedd" stroke="#a34700" stroke-width="1.6"/>
+<text x="562" y="207" font-size="13" fill="#a34700" text-anchor="middle" font-weight="700">la configuració, tu</text>
+<rect x="638" y="184" width="136" height="36" rx="6" fill="#e3eefa" stroke="#0b57a4" stroke-width="1.6"/>
+<text x="706" y="207" font-size="14" fill="#0b57a4" text-anchor="middle" font-weight="700">el proveïdor</text>
+<text x="28" y="250" font-size="14" fill="#17313a" text-anchor="start" font-weight="600">Sistema i pegats</text>
+<rect x="206" y="226" width="136" height="36" rx="6" fill="#fdeedd" stroke="#a34700" stroke-width="1.6"/>
+<text x="274" y="249" font-size="14" fill="#a34700" text-anchor="middle" font-weight="700">tu</text>
+<rect x="350" y="226" width="136" height="36" rx="6" fill="#fdeedd" stroke="#a34700" stroke-width="1.6"/>
+<text x="418" y="249" font-size="14" fill="#a34700" text-anchor="middle" font-weight="700">tu</text>
+<rect x="494" y="226" width="136" height="36" rx="6" fill="#e3eefa" stroke="#0b57a4" stroke-width="1.6"/>
+<text x="562" y="249" font-size="14" fill="#0b57a4" text-anchor="middle" font-weight="700">el proveïdor</text>
+<rect x="638" y="226" width="136" height="36" rx="6" fill="#e3eefa" stroke="#0b57a4" stroke-width="1.6"/>
+<text x="706" y="249" font-size="14" fill="#0b57a4" text-anchor="middle" font-weight="700">el proveïdor</text>
+<text x="28" y="292" font-size="14" fill="#17313a" text-anchor="start" font-weight="600">Maquinari i xarxa</text>
+<rect x="206" y="268" width="136" height="36" rx="6" fill="#fdeedd" stroke="#a34700" stroke-width="1.6"/>
+<text x="274" y="291" font-size="14" fill="#a34700" text-anchor="middle" font-weight="700">tu</text>
+<rect x="350" y="268" width="136" height="36" rx="6" fill="#e3eefa" stroke="#0b57a4" stroke-width="1.6"/>
+<text x="418" y="291" font-size="14" fill="#0b57a4" text-anchor="middle" font-weight="700">el proveïdor</text>
+<rect x="494" y="268" width="136" height="36" rx="6" fill="#e3eefa" stroke="#0b57a4" stroke-width="1.6"/>
+<text x="562" y="291" font-size="14" fill="#0b57a4" text-anchor="middle" font-weight="700">el proveïdor</text>
+<rect x="638" y="268" width="136" height="36" rx="6" fill="#e3eefa" stroke="#0b57a4" stroke-width="1.6"/>
+<text x="706" y="291" font-size="14" fill="#0b57a4" text-anchor="middle" font-weight="700">el proveïdor</text>
+<text x="28" y="334" font-size="14" fill="#17313a" text-anchor="start" font-weight="600">Edifici i corrent</text>
+<rect x="206" y="310" width="136" height="36" rx="6" fill="#fdeedd" stroke="#a34700" stroke-width="1.6"/>
+<text x="274" y="333" font-size="14" fill="#a34700" text-anchor="middle" font-weight="700">tu</text>
+<rect x="350" y="310" width="136" height="36" rx="6" fill="#e3eefa" stroke="#0b57a4" stroke-width="1.6"/>
+<text x="418" y="333" font-size="14" fill="#0b57a4" text-anchor="middle" font-weight="700">el proveïdor</text>
+<rect x="494" y="310" width="136" height="36" rx="6" fill="#e3eefa" stroke="#0b57a4" stroke-width="1.6"/>
+<text x="562" y="333" font-size="14" fill="#0b57a4" text-anchor="middle" font-weight="700">el proveïdor</text>
+<rect x="638" y="310" width="136" height="36" rx="6" fill="#e3eefa" stroke="#0b57a4" stroke-width="1.6"/>
+<text x="706" y="333" font-size="14" fill="#0b57a4" text-anchor="middle" font-weight="700">el proveïdor</text>
+<rect x="22" y="96" width="756" height="84" rx="8" fill="none" stroke="#b3261e" stroke-width="2" stroke-dasharray="7 4"/>
+<rect x="28" y="360" width="744" height="62" rx="8" fill="#f1f5f6" stroke="#c3d0d4" stroke-width="1.5"/>
+<text x="44" y="384" font-size="14" fill="#17313a" text-anchor="start" font-weight="400">Les dues files de dalt són sempre teves. Gairebé tots els ensurts passen aquí.</text>
+<text x="44" y="406" font-size="14" fill="#17313a" text-anchor="start" font-weight="400">Les còpies i els pegats d&#x27;una màquina virtual no es fan sols: cal demanar-los.</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" role="img" aria-labelledby="t d" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+<title id="t">Com es decideix un permís</title>
+<desc id="d">Primer es mira si alguna política ho nega: si és que sí, és no. Després es mira si alguna ho permet: si és que sí, és sí. Si ningú no n&#x27;ha dit res, és no.</desc>
+<defs><marker id="f17313a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#17313a"/></marker><marker id="f00695c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#00695c"/></marker><marker id="fb3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b3261e"/></marker></defs>
+<rect x="1" y="1" width="798" height="378" rx="14" fill="#ffffff" stroke="#c3d0d4"/>
+<text x="28" y="40" font-size="21" font-weight="700" fill="#00695c">Com es decideix un permís</text>
+<rect x="28.0" y="112.0" width="164" height="76" rx="9" fill="#f1f5f6" stroke="#48606a" stroke-width="1.8"/>
+<text x="110" y="146.25" font-size="15" fill="#48606a" text-anchor="middle" font-weight="700">Petició</text>
+<text x="110" y="165.25" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">qui, acció i cosa</text>
+<rect x="238.0" y="112.0" width="184" height="76" rx="9" fill="#fbe9e7" stroke="#b3261e" stroke-width="1.8"/>
+<text x="330" y="146.25" font-size="15" fill="#b3261e" text-anchor="middle" font-weight="700">Algú ho nega?</text>
+<text x="330" y="165.25" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">Effect: Deny</text>
+<circle cx="238" cy="112" r="13" fill="#b3261e"/>
+<text x="238" y="117" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">1</text>
+<rect x="478.0" y="112.0" width="184" height="76" rx="9" fill="#e0f2f0" stroke="#00695c" stroke-width="1.8"/>
+<text x="570" y="146.25" font-size="15" fill="#00695c" text-anchor="middle" font-weight="700">Algú ho permet?</text>
+<text x="570" y="165.25" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">Effect: Allow</text>
+<circle cx="478" cy="112" r="13" fill="#00695c"/>
+<text x="478" y="117" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">2</text>
+<rect x="686.0" y="112.0" width="80" height="76" rx="9" fill="#b3261e" stroke="#b3261e" stroke-width="1.8"/>
+<text x="726" y="156.3" font-size="18" fill="#ffffff" text-anchor="middle" font-weight="700">NO</text>
+<polyline points="194,150 234,150" fill="none" stroke="#17313a" stroke-width="2.8" stroke-linejoin="round" marker-end="url(#f17313a)"/>
+<polyline points="424,150 474,150" fill="none" stroke="#17313a" stroke-width="2.8" stroke-linejoin="round" marker-end="url(#f17313a)"/>
+<text x="449" y="140" font-size="13" fill="#17313a" text-anchor="middle" font-weight="700">no</text>
+<polyline points="664,150 682,150" fill="none" stroke="#17313a" stroke-width="2.8" stroke-linejoin="round" marker-end="url(#f17313a)"/>
+<text x="673" y="136" font-size="13" fill="#17313a" text-anchor="middle" font-weight="700">no</text>
+<polyline points="330,190 330,226" fill="none" stroke="#b3261e" stroke-width="3" stroke-linejoin="round" marker-end="url(#fb3261e)"/>
+<text x="342" y="214" font-size="13" fill="#b3261e" text-anchor="start" font-weight="700">sí</text>
+<rect x="275.0" y="228.0" width="110" height="52" rx="9" fill="#b3261e" stroke="#b3261e" stroke-width="1.8"/>
+<text x="330" y="260.3" font-size="18" fill="#ffffff" text-anchor="middle" font-weight="700">NO</text>
+<polyline points="570,190 570,226" fill="none" stroke="#00695c" stroke-width="3" stroke-linejoin="round" marker-end="url(#f00695c)"/>
+<text x="582" y="214" font-size="13" fill="#00695c" text-anchor="start" font-weight="700">sí</text>
+<rect x="515.0" y="228.0" width="110" height="52" rx="9" fill="#00695c" stroke="#00695c" stroke-width="1.8"/>
+<text x="570" y="260.3" font-size="18" fill="#ffffff" text-anchor="middle" font-weight="700">SÍ</text>
+<rect x="28" y="298" width="744" height="62" rx="8" fill="#f1f5f6" stroke="#c3d0d4" stroke-width="1.5"/>
+<text x="44" y="322" font-size="14" fill="#17313a" text-anchor="start" font-weight="400">Un sol «Deny» guanya deu «Allow». I el que no s&#x27;ha dit, és que no.</text>
+<text x="44" y="344" font-size="14" fill="#17313a" text-anchor="start" font-weight="400">Dipòsit i contingut són dues coses: …:::empresa-lab-web és llistar; …:::empresa-lab-web/* és llegir.</text>
+</svg>

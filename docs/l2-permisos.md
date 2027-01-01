@@ -20,13 +20,7 @@
 
 ## Com es decideix
 
-```text
-Algú ho nega explícitament?  ── sí ──►  NO
-          │ no
-Algú ho permet?              ── sí ──►  SÍ
-          │ no
-                                        NO
-```
+[![Si algú ho nega, no; si algú ho permet, sí; si ningú no diu res, no](assets/images/com-es-decideix.svg){ width="800" loading=lazy }](assets/images/com-es-decideix.svg)
 
 Practica-ho sense núvol:
 
